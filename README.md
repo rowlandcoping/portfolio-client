@@ -7,7 +7,7 @@ Welcome to the Readme for my personal portfolio website. The site itself contain
 The concept itself goes back to the days when my Dad purchased a pure word processing machine with very similar navigation (admittedly in black and white!) which led to a pinterest crawl for further inspiration.  The choice to use keyboard navigation was one which I didn't realise the full implications of at the time - needless to say a very simple visual design choice has since become a lot more complex under the hood.
 
 ## Live Platform
-You can view the live version of my portfolio [here](https://rowlandnet.online).
+You can view the live version of my portfolio [here](https://johnhall.uk).
 
 ## Features
 - Engaging retro design on both desktop on mobile.
@@ -24,7 +24,7 @@ You can view the live version of my portfolio [here](https://rowlandnet.online).
 - JavaScript (ES6+)
 - Typescript
 - React.js (Vite, Zustand, Tanstack Router, Tanstack Query)
-- Currently hosted on shared hosting by NameCheap
+- Hosted on my own Ubuntu VPS in Docker behind Nginx, with Cloudflare DNS/SSL, automated nightly backups and weekly updates (see [vps-config](https://github.com/rowlandcoping/vps-config))
 
 ## Local Installation Instructions
 
@@ -44,4 +44,4 @@ Keep in mind this project was build with Vite so setting up is extremely straigh
     - `VITE_SERVER_URL`: This is the address of the server.  In dev it's your localhost and the port number of the server (normally 3500). Before building for production this will need to be set to to the production server.
     - `VITE_USER_UUID`: This is a unique ID generated for every user on the server.  Currently it is only accessible directly from the database (use Postman or a PSQL query) but in production where multiple users are active on the server a user will be able to access their ID directly from their account.
 
-If you are interested in using the node server as a back-end for your own portfolio please [contact me](https://rowlandnet.online/profile/contact), I'm always happy to help.
+If you are interested in using the node server as a back-end for your own portfolio please [contact me](https://johnhall.uk/profile/contact), I'm always happy to help.
